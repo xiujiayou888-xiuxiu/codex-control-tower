@@ -1,0 +1,7 @@
+{
+  "name": "codex-control-tower",
+  "version": "0.2.1",
+  "description": "Safe, idempotent Windows bootstrap for a local Codex Control Tower V2.1 project.",
+  "entrypoint": "SKILL.md",
+  "platforms": ["windows"]
+}

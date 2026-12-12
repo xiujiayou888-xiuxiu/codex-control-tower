@@ -1,0 +1,7 @@
+{
+  "schema_version": "control-tower.dispatch-index.v2",
+  "project_state": "LOCAL_SCAFFOLD",
+  "dispatch_ready": false,
+  "registration_required": true,
+  "tasks": []
+}

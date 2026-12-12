@@ -1,0 +1,6 @@
+interface:
+  display_name: "Codex 控制塔安装器"
+  short_description: "安全初始化并审计本地 V2.1 控制塔项目"
+  default_prompt: "Use $codex-control-tower to safely initialize and audit a local Windows Control Tower project."
+policy:
+  allow_implicit_invocation: true

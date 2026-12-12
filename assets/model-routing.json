@@ -1,0 +1,12 @@
+{
+  "schema_version": "control-tower.model-routing.v2.1",
+  "contract_version": "2.1",
+  "default_route": "cost-first",
+  "escalation": "validated-failure-required",
+  "tiers": {
+    "light": { "model": "gpt-5.6-luna", "reasoning": "low" },
+    "standard": { "model": "gpt-5.6-terra", "reasoning": "medium" },
+    "complex": { "model": "gpt-5.6-sol", "reasoning": "high" },
+    "critical": { "model": "gpt-5.6-sol", "reasoning": "xhigh", "risk_confirmation_required": true }
+  }
+}
